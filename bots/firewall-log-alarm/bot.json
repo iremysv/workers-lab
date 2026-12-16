@@ -40,5 +40,6 @@
     "fla_incidents: alarms and status, 30 days; Workers keeps acked_by (nulled by /forget), tgcloud keeps no user id",
     "KV / cache fla:mute:<ip> (1 h TTL), tgcloud cache fla:exp:<ip>:<port> (1 h TTL), kv fla:settings, fla:seq, admin:ids"
   ],
+  "videoUrl": "https://drive.google.com/file/d/1hS0H0AjvEZLI9UcLiCws-RsQTEJkovrk/view?usp=share_link",
   "notes": "Burst counters are in D1 (Workers) and cache.incr (tgcloud), not KV or a Durable Object, following the per-request KV write rule in AGENTS.md. Sensor script: agent/ship-logs.mjs --demo."
 }
